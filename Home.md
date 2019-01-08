@@ -1,6 +1,6 @@
 Welcome to the esp-rpi-notes wiki!
 
-* 3D Printing a Raspbery PI 3 Case
+* [3D Printing a Raspbery PI 3 Case](https://github.com/gymadarasz/esp-rpi-notes/wiki/3D-Printing-a-Raspbery-PI-3-Case)
 * Raspberry Pi 3 B+ Setup
 * Create Raspbian Bootable Flash Installer
 * Install Raspbian to Pi
